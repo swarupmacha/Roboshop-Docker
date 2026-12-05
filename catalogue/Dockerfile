@@ -1,5 +1,6 @@
 FROM node:20
-WORKDIR /app #creates and move to directory
+WORKDIR /app 
+#creates and move to directory
 COPY package.json .
 COPY *.js .
 RUN npm install
