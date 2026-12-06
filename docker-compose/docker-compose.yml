@@ -1,13 +1,13 @@
 services:
   catalogue:
-    build: ./catalogue 
+    build: ../catalogue 
     image: swarupmacha/catalogue:1.0.0
     container_name: catalogue
     depends_on:
     - mongodb
 
   user:
-    build: ./user
+    build: ../user
     image: swarupmacha/user:1.0.0
     container_name: user
     depends_on:
@@ -18,7 +18,7 @@ services:
     container_name: redis
   
   frontend:
-    build: ./frontend 
+    build: ../frontend 
     image: swarupmacha/frontend:1.0.0
     container_name: frontend
     ports:
@@ -28,7 +28,7 @@ services:
     - user    
 
   mongodb:
-    build: ./mongodb
+    build: ../mongodb
     image: swarupmacha/mongodb:1.0.0
     container_name: mongodb
 
